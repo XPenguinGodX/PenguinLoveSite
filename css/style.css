@@ -1,0 +1,428 @@
+
+nav li{
+    padding: 20px;
+    margin: 12px;
+    display: inline;
+    
+}
+
+nav{
+    padding-bottom: 12px;
+    padding-top: 12px;
+    background-color: lavender;
+    border-color:skyblue;
+    border-style:solid;
+    border-width: 10px;
+    box-shadow: black;
+}
+
+a{
+    background-color: rgb(83, 179, 239);
+    border-color: black;
+    border-style: groove;
+    border-radius: 12px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 12px;
+    font-size: x-large;
+    text-decoration-line: none;
+    color: black;
+}
+
+.Love{
+    display: inline-block;
+    animation: Love 1s infinite alternate;
+    color: red;
+}
+
+.firstP{
+    padding: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 4);
+    box-sizing: border-box;
+    background-color: lavender;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.secondP{
+    padding: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 4);
+    box-sizing: border-box;
+    background-color: lavender;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.UsButOnTheMoon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pageTitle{
+    text-align: center;
+    margin: 20px 0;
+    padding: 12px;
+    background-color: lavender;
+    border: 10px solid skyblue;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    box-sizing: border-box;
+}
+
+.slideshow{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.slideshow-window{
+    position: relative;
+    width: min(900px, 92vw);
+    background-color: lavender;
+    border: 10px solid skyblue;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    box-sizing: border-box;
+    padding: 12px;
+    border-radius: 16px;
+}
+
+/* each slide */
+.slide{
+    margin: 0;
+    display: none; /* JS will toggle */
+    text-align: center;
+}
+
+.slide.is-active{
+    display: block;
+}
+
+.slide img{
+  width: 100%;
+  height: 650px;      /* make it bigger */
+  object-fit: contain; /* ✅ shows whole photo */
+  border-radius: 14px;
+  border: 6px groove black;
+  box-sizing: border-box;
+  background-color: lavender; 
+}
+.slide figcaption{
+    margin-top: 10px;
+    padding: 10px;
+    background-color: lavender;
+    border: 6px solid skyblue;
+    border-radius: 12px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+}
+
+/* Prev/Next buttons styled like your <a> buttons */
+.slide-btn{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgb(83, 179, 239);
+    border: 6px groove black;
+    border-radius: 12px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+    padding: 10px 16px;
+    cursor: pointer;
+    color: black;
+    user-select: none;
+}
+
+.slide-btn.prev{ left: 14px; }
+.slide-btn.next{ right: 14px; }
+
+.slide-btn:hover{
+    filter: brightness(1.05);
+}
+
+.slide-btn:active{
+    transform: translateY(-50%) scale(0.98);
+}
+
+/* Dots */
+.slide-dots{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    background-color: lavender;
+    border: 6px solid skyblue;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+.dot{
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 3px solid black;
+    background-color: rgb(83, 179, 239);
+    cursor: pointer;
+}
+
+.dot.is-active{
+    background-color: red;
+    animation: Love 1s infinite alternate; /* re-use your Love animation */
+}
+
+/* Optional: make nav buttons feel nicer when hovering */
+a:hover{
+    filter: brightness(1.05);
+}
+
+/* ============================
+   ALTERNATES PAGE (Timeline + Playlist)
+   ============================ */
+
+.altCard{
+    width: min(950px, 92vw);
+    margin: 20px auto;
+    padding: 16px;
+    background-color: lavender;
+    border: 10px solid skyblue;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    box-sizing: border-box;
+}
+
+.sectionTitle{
+    margin: 0 0 8px 0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+    text-align: center;
+}
+
+.sectionDesc{
+    margin: 0 0 14px 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+    text-align: center;
+}
+
+/* ============================
+   TIMELINE
+   ============================ */
+
+.timeline{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    position: relative;
+}
+
+/* The vertical line */
+.timeline::before{
+    content: "";
+    position: absolute;
+    left: 32px;
+    top: 0;
+    bottom: 0;
+    width: 6px;
+    background-color: skyblue;
+    border-radius: 6px;
+}
+
+/* One timeline row */
+.timelineItem{
+    position: relative;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 10px 0 10px 0;
+    margin-left: 0;
+}
+
+/* The dot on the line */
+.timelineItem::before{
+    content: "";
+    position: absolute;
+    left: 26px;
+    top: 24px;
+    width: 18px;
+    height: 18px;
+    background-color: rgb(83, 179, 239);
+    border: 4px groove black;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+/* The date badge */
+.timeBadge{
+    min-width: 130px;
+    margin-left: 60px; /* pushes badge right of the line */
+    padding: 10px 12px;
+    background-color: rgb(83, 179, 239);
+    border: 6px groove black;
+    border-radius: 12px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* The main content card */
+.timeContent{
+    flex: 1;
+    padding: 12px;
+    background-color: rgba(255, 255, 255, 0.35);
+    border: 6px solid skyblue;
+    border-radius: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.timeContent h3{
+    margin: 0 0 8px 0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-large;
+}
+
+.timeContent p{
+    margin: 0 0 10px 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+}
+
+/* Tags under each memory */
+.memoryTags{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.memoryTags li{
+    display: inline-block;
+    padding: 8px 10px;
+    margin: 0;
+    background-color: lavender;
+    border: 3px solid rgba(0, 0, 0, 0.25);
+    border-radius: 12px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: medium;
+}
+
+
+.playlistCard{
+    margin-top: 14px;
+    padding: 14px;
+    background-color: rgba(255, 255, 255, 0.35);
+    border: 6px solid skyblue;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+.playlistCard h3{
+    margin: 0 0 8px 0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-large;
+    text-align: center;
+}
+
+.playlistNote{
+    margin: 0 0 12px 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+    text-align: center;
+}
+
+/* Song list */
+.songList{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.songItem{
+    padding: 12px;
+    margin: 10px 0;
+    background-color: lavender;
+    border: 3px solid rgba(0, 0, 0, 0.25);
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+/* Style each part */
+.songTitle{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-large;
+}
+
+.songArtist{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+    margin-left: 10px;
+}
+
+.songWhy{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+    margin-left: 10px;
+}
+
+/* Spotify embed placeholder */
+.embedSpot{
+    padding: 14px;
+  height: auto;
+}
+
+.embedSpot h3{
+    margin: 0 0 8px 0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-large;
+}
+
+
+
+@media (max-width: 720px){
+    .timeline::before{
+        left: 18px;
+    }
+
+    .timelineItem::before{
+        left: 12px;
+    }
+
+    .timeBadge{
+        margin-left: 40px;
+        min-width: 110px;
+        font-size: medium;
+        padding: 8px 10px;
+    }
+
+    .timelineItem{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .timeContent{
+        width: calc(100% - 40px);
+        margin-left: 40px;
+    }
+}
+
+.embedSpot iframe{
+  display: block;            
+  height: 352px;             
+  max-width: 850px;
+  width: 100%;
+  margin: 0 auto;   
+}
+
+
+@keyframes Love {
+  from { transform: scale(1); opacity: 0.6; }
+  to   { transform: scale(1.08); opacity: 1; }
+}

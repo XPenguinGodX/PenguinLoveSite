@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Favorite Pictures of Us</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <ul class="navbar">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Photos of us</a></li>
+          <li><a href="game.html">Play me</a></li>
+          <li><a href="alternates.html">Check me out</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="pageTitle">My Favorite Pictures of Us</h1>
+
+    <section class="slideshow" aria-label="Photo slideshow">
+  <div class="slideshow-window">
+    <figure class="slide is-active">
+      <img id="slideImage" src="imagesofus/pic1.jpg" alt="Slideshow photo" />
+      <figcaption id="slideCaption">❤</figcaption>
+    </figure>
+
+    <button class="slide-btn prev" type="button" aria-label="Previous photo">&#10094;</button>
+    <button class="slide-btn next" type="button" aria-label="Next photo">&#10095;</button>
+  </div>
+
+  <div class="slide-dots" id="slideDots" aria-label="Choose a photo"></div>
+</section>
+
+
+        <!-- Dots (optional, but common for slideshows) -->
+        <div class="slide-dots" aria-label="Choose a photo">
+          
+        </div>
+      </section>
+    </main>
+    <script src="js/slideshow.js"></script>
+  </body>
+</html>

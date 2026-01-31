@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Play With Me</title>
+    <link rel="stylesheet" href="css/gamestyle.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <ul class="navbar">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Photos of us</a></li>
+          <li><a href="game.html">Play me</a></li>
+          <li><a href="alternates.html">Check me out</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="pageTitle">Play With Me <span class="Love">❤</span></h1>
+
+      <!-- Jump Links -->
+      <section class="game-card">
+        <h2>Pick a game:</h2>
+        <div class="gameArea">
+          <a href="#hidden-heart">Find the Hidden Heart</a>
+          <a href="#love-quiz">Love Quiz</a>
+          <a href="#memory-match">Memory Match</a>
+        </div>
+      </section>
+
+      <!-- GAME 1: Find the Hidden Heart -->
+      <section class="game-card" id="hidden-heart">
+        <h2>Find the Hidden Heart <span class="Love">❤</span></h2>
+        <p class="gameDesc">
+          One tile has the heart. Click tiles until you find it!
+        </p>
+
+        <div class="tileGrid gameArea" aria-label="Hidden heart tile grid">
+          <button class="tile" type="button" aria-label="Tile 1">?</button>
+          <button class="tile" type="button" aria-label="Tile 2">?</button>
+          <button class="tile" type="button" aria-label="Tile 3">?</button>
+          <button class="tile" type="button" aria-label="Tile 4">?</button>
+          <button class="tile" type="button" aria-label="Tile 5">?</button>
+          <button class="tile" type="button" aria-label="Tile 6">?</button>
+          <button class="tile" type="button" aria-label="Tile 7">?</button>
+          <button class="tile" type="button" aria-label="Tile 8">?</button>
+          <button class="tile" type="button" aria-label="Tile 9">?</button>
+        </div>
+
+        <div class="gameControls">
+          <button class="gameBtn" type="button">Reset</button>
+          <p class="gameMessage">Click a tile to start!</p>
+        </div>
+      </section>
+
+      <!-- GAME 2: Love Quiz -->
+      <section class="game-card" id="love-quiz">
+        <h2>Love Quiz 📝</h2>
+        <p class="gameDesc">
+          Answer a few questions about us.
+        </p>
+
+        <form class="gameArea" aria-label="Love quiz form">
+          <fieldset class="quizBlock">
+            <legend>1) What is our perfect date vibe?</legend>
+            <label class="quizOption">
+              <input type="radio" name="q1" value="movies" />
+              Currently Binged show + FOOD
+            </label>
+            <label class="quizOption">
+              <input type="radio" name="q1" value="bump" />
+              Bumper cars + cuddles that leads to nap
+            </label>
+            <label class="quizOption">
+              <input type="radio" name="q1" value="adventure" />
+              being with each other
+            </label>
+          </fieldset>
+
+          <fieldset class="quizBlock">
+            <legend>2) Which one describes us best?</legend>
+            <label class="quizOption">
+              <input type="radio" name="q2" value="chaotic-cute" />
+              Chaotic cute
+            </label>
+            <label class="quizOption">
+              <input type="radio" name="q2" value="cozy" />
+              Cozy and calm
+            </label>
+            <label class="quizOption">
+              <input type="radio" name="q2" value="soulmates" />
+              Soulmates fr
+            </label>
+          </fieldset>
+
+          <fieldset class="quizBlock">
+            <legend>3) Pick a love symbol:</legend>
+            <label class="quizOption">
+              <input type="radio" name="q3" value="heart" />
+              ❤ Heart
+            </label>
+            <label class="quizOption">
+              <input type="radio" name="q3" value="moon" />
+              🌙 Moon
+            </label>
+            <label class="quizOption">
+              <input type="radio" name="q3" value="penguin" />
+              🐧 Penguin
+            </label>
+          </fieldset>
+
+          <div class="gameControls">
+            <button class="gameBtn" type="button">Submit Quiz</button>
+            <button class="gameBtn" type="reset">Reset</button>
+          </div>
+
+          <p class="gameMessage">Your score/result will show here.</p>
+        </form>
+      </section>
+
+      <!-- GAME 3: Memory Match -->
+      <section class="game-card" id="memory-match">
+        <h2>Memory Match 🎴</h2>
+        <p class="gameDesc">
+          Flip cards and match pairs! 
+        </p>
+
+        <div class="matchGrid gameArea" aria-label="Memory match grid">
+          <!-- 12 cards (6 pairs) -->
+          <button class="matchCard" type="button" aria-label="Card 1">💙</button>
+          <button class="matchCard" type="button" aria-label="Card 2">💙</button>
+
+          <button class="matchCard" type="button" aria-label="Card 3">🌙</button>
+          <button class="matchCard" type="button" aria-label="Card 4">🌙</button>
+
+          <button class="matchCard" type="button" aria-label="Card 5">🐧</button>
+          <button class="matchCard" type="button" aria-label="Card 6">🐧</button>
+
+          <button class="matchCard" type="button" aria-label="Card 7">🌸</button>
+          <button class="matchCard" type="button" aria-label="Card 8">🌸</button>
+
+          <button class="matchCard" type="button" aria-label="Card 9">🐄</button>
+          <button class="matchCard" type="button" aria-label="Card 10">🐄</button>
+
+          <button class="matchCard" type="button" aria-label="Card 11">❤</button>
+          <button class="matchCard" type="button" aria-label="Card 12">❤</button>
+        </div>
+
+        <div class="gameControls">
+          <button class="gameBtn" type="button">Restart</button>
+          <p class="gameMessage">Try to find all the matches!</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="siteFooter">
+      <p>Made with love <span class="Love">❤</span></p>
+    </footer>
+    <script src="js/game.js"></script>
+  </body>
+</html>
